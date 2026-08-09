@@ -1,0 +1,6 @@
+{
+  "name": "CS2 WebGL Experience",
+  "description": "High-fidelity CS2 inspired 3D browser experience with agent inspection, weapons & knives, skins, volumetric smoke, and cross-platform controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
